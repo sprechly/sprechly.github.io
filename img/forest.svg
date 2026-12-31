@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @media (prefers-color-scheme: light) {
+      #mist stop:nth-child(1) { stop-color: #fffac4 }
+      #mist stop:nth-child(2) { stop-color: #d3efaa }
+      #mist stop:nth-child(3) { stop-color: #82d6ad }
+      #mist stop:nth-child(4) { stop-color: #54b3b0 }
+      #canopy { fill: #77bd91 }
+      #hills { fill: #52a98c }
+      #trunks { fill: #368f80 }
+      #undergrowth { fill: #287679 }
+    }
+  </style>
+  <defs>
+    <radialGradient id="mist" cx=".59" cy=".46" r=".65">
+      <stop stop-color="#bff4a5"/>
+      <stop offset=".32" stop-color="#4dc7a0"/>
+      <stop offset=".67" stop-color="#087479"/>
+      <stop offset="1" stop-color="#06223b"/>
+    </radialGradient>
+    <linearGradient id="light" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffeeb2" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#a8fdb5" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#fffa77"/>
+      <stop offset=".16" stop-color="#f8ff65" stop-opacity=".64"/>
+      <stop offset=".45" stop-color="#e7ff40" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#cdff21" stop-opacity="0"/>
+    </radialGradient>
+    <g id="fly">
+      <circle r="49" fill="url(#halo)"/>
+      <circle r="6" fill="#ffffcd"/>
+    </g>
+    <g id="swarm">
+      <use xlink:href="#fly"/>
+      <use xlink:href="#fly" transform="translate(-79 52) scale(.43)"/>
+      <use xlink:href="#fly" transform="translate(121 -92) scale(.62)"/>
+      <use xlink:href="#fly" transform="translate(156 70) scale(.26)"/>
+      <use xlink:href="#fly" transform="translate(64 -184) scale(.29)"/>
+    </g>
+    <path id="trees" d="M0 0h24l-4 283 58-92-59 132 18 452H0zm99 0h10l4 771H87l18-495zm93 0h37l-8 179 36-54-37 84 1 381 19 186h-79l25-202 10-184-55-151 55 113zm95 0h15l14 800h-34z"/>
+    <path id="branch" d="M0 0Q15-76 147-125 50-73 0 0M23-30Q8-65 55-115q-1 48-32 85M47-52Q58-108 92-132q-6 44-45 80M75-76q11-52 57-69-22 52-57 69M24-29q60-31 93-15-40 20-93 15M62-60q45-31 95-25-38 30-95 25M97-98q41-41 89-36-30 30-89 36"/>
+    <g id="ferns">
+      <use xlink:href="#branch"/>
+      <use xlink:href="#branch" transform="rotate(-42) scale(.9)"/>
+      <use xlink:href="#branch" transform="scale(-.8 .8)"/>
+      <use xlink:href="#branch" transform="rotate(32) scale(.7)"/>
+    </g>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#mist)"/>
+  <g fill="#00505c" opacity=".32">
+    <use xlink:href="#trees" transform="translate(0 0) scale(1.7 1)"/>
+    <use xlink:href="#trees" x="567"/>
+    <use xlink:href="#trees" transform="translate(1230 0) scale(-1 1)"/>
+    <use xlink:href="#trees" x="1280"/>
+    <path d="M0 438Q324 700 734 644T1600 413V1000H0Z"/>
+  </g>
+  <path fill="url(#light)" d="M1070 0h77L361 847H180zm100 0h181L630 900H421zm227 0h39L752 960H626z"/>
+  <g id="canopy" fill="#09525a">
+    <path d="M350 0h412Q621 34 473 101zM914 0h370l-86 94Q1090 31 914 0"/>
+    <use xlink:href="#branch" transform="translate(621 12) scale(.8 -.8)"/>
+    <use xlink:href="#branch" transform="translate(1126 35) scale(-1 -.8)"/>
+  </g>
+  <g id="hills" fill="#06444e">
+    <path d="M0 0h317l-27 122 95 167L338 0h78l8 489 48 247q225 69 406-10 300-128 722-200v474H0V608q198-12 380 96l10-356-124-182L0 188Z"/>
+    <path d="M1245 0l-12 243 145-118-140 158 65 432h-136l34-408-98-165 99 129-8-271Z"/>
+    <use xlink:href="#ferns" transform="translate(490 769) scale(.62)"/>
+    <use xlink:href="#ferns" transform="translate(1310 638) scale(.72)"/>
+  </g>
+  <g id="trunks" fill="#032a38">
+    <path d="M0 0h160l49 307 113-83-108 104 46 341 69 86q365 46 585 245H0ZM1600 0h-223l30 127-203 30-119-43 110 64 211-14-31 291-92 85 90-59-58 184-128 98 413-3Z"/>
+    <path d="M1600 525q-122 110-290 181t-279 69Q829 819 535 1000h1065Z"/>
+    <use xlink:href="#ferns" transform="translate(326 772) rotate(-17)"/>
+    <use xlink:href="#ferns" transform="translate(1140 792) scale(-.68 .68)"/>
+    <use xlink:href="#branch" transform="translate(1380 120) scale(-1.6 -1.6)"/>
+  </g>
+  <g id="undergrowth" fill="#031e2c">
+    <path d="M0 0h590L310 99 114 136 0 363zm1600 0h-274l177 277 97 91zM0 669q394 127 694 331H0zm1600-44q-240 234-745 375h745z"/>
+    <use xlink:href="#ferns" transform="translate(90 765) scale(1.55)"/>
+    <use xlink:href="#ferns" transform="translate(423 911) scale(.8)"/>
+    <use xlink:href="#ferns" transform="translate(1470 782) scale(-1.44 1.44)"/>
+    <use xlink:href="#ferns" transform="translate(1223 921) rotate(-19)"/>
+    <use xlink:href="#ferns" transform="translate(394 14) scale(1.45 -1.45)"/>
+  </g>
+  <use xlink:href="#swarm" transform="translate(78 505) rotate(25) scale(1.4)"/>
+  <use xlink:href="#swarm" transform="translate(326 650) scale(.72)"/>
+  <use xlink:href="#swarm" transform="translate(410 858) rotate(-15) scale(1.3)"/>
+  <use xlink:href="#swarm" transform="translate(647 661) rotate(75) scale(.52)"/>
+  <use xlink:href="#swarm" transform="translate(954 404) rotate(-52) scale(.52)"/>
+  <use xlink:href="#swarm" transform="translate(792 799) rotate(32)"/>
+  <use xlink:href="#swarm" transform="translate(1110 653) scale(-.73 .73)"/>
+  <use xlink:href="#swarm" transform="translate(1251 852) rotate(133) scale(1.2)"/>
+  <use xlink:href="#swarm" transform="translate(1458 559) rotate(26) scale(-1.55 1.55)"/>
+  <use xlink:href="#swarm" transform="translate(1488 243) scale(.65)"/>
+</svg>

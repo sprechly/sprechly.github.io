@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @media (max-aspect-ratio: 6/5) {
+      #tower { transform: translateX(-235px) }
+    }
+    @media (max-aspect-ratio: 4/5) {
+      #tower { transform: translateX(-382px) }
+    }
+    @media (prefers-color-scheme: light) {
+      #sky stop:nth-child(1) { stop-color: #76a5da }
+      #sky stop:nth-child(2) { stop-color: #adc9e8 }
+      #sky stop:nth-child(3) { stop-color: #cad9ed }
+      #sky stop:nth-child(4) { stop-color: #88a9d8 }
+      #mist stop:nth-child(1) { stop-color: #e0edff }
+      #mist stop:nth-child(2) { stop-color: #e0edff }
+      #mist stop:nth-child(3) { stop-color: #6193cc }
+      #haze stop:nth-child(1) { stop-color: #ffb5af }
+      #skyline { fill: #849bc4 }
+      #rooftops { fill: #5b7cac }
+      #rain path { stroke: white; opacity: .32 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0e1b34"/>
+      <stop offset=".5" stop-color="#345777"/>
+      <stop offset=".74" stop-color="#6789a3"/>
+      <stop offset="1" stop-color="#253653"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#db9ba7" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#a18fc7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop stop-color="#94aed1" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#94aed1" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#172644" stop-opacity=".8"/>
+    </linearGradient>
+    <pattern id="rain" width="347" height="295" patternUnits="userSpaceOnUse">
+      <path stroke="#c6def7" stroke-width="1.5" opacity=".12" d="M37 25l-8 36m65 104-4 18m79 52-9 40m152-224-5 23m-64 75-8 35m-75-117-6 28m151 119-3 15"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <g id="tower">
+    <ellipse cx="1280" cy="622" rx="612" ry="500" fill="url(#haze)"/>
+    <path fill="#435677" d="M1130 890Q1264 615 1274 396h12q10 219 144 494h-35q-115-430-230 0z"/>
+    <path fill="#435677" d="M1274 399l4-148h4l4 148zm-28 157h68v26h-68zm11-116h46v16h-46z"/>
+    <path fill="#ffc2a3" opacity=".85" d="M1247 560h66v6h-66zm11-116h44v5h-44z"/>
+    <circle cx="1280" cy="252" r="4" fill="#ffb59a"/>
+  </g>
+  <path id="skyline" fill="#415e80" opacity=".65" d="M0 870V624h153v98h72V581h87v120h40v-35h61v109h86v-66h59v49h112v-79h79v71h142v-38h55v-88h86v124h53v-46h72v67h171v-88h73v47h63V596h136v274z"/>
+  <path id="rooftops" fill="#304e70" d="M0 1000V543h95v199h56v57h113v-53h72v-35h49v108h170v-43h97v90h144V764h96v73h102v-69h65v-49h67v110h140v-67h90v46h64V694h122v77h108v229z"/>
+  <path stroke="#fdd6b0" stroke-width="5" opacity=".5" d="M21 593h13m19 0h8m215 185h8m78-36h9m473 42h12m233-41h8m304-21h13m7 0h8"/>
+  <rect y="550" width="1600" height="450" fill="url(#mist)"/>
+  <rect width="1600" height="1000" fill="url(#rain)"/>
+</svg>

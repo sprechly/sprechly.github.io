@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @media (max-aspect-ratio: 6/5) {
+      #sunset { transform: translateX(245px) }
+      #palm { transform: translate(-235px, 52px) scale(.96) }
+    }
+    @media (max-aspect-ratio: 3/4) {
+      #sunset { transform: translate(407px, 135px) scale(.8) }
+      #palm { transform: translate(-87px, 109px) scale(.77) }
+    }
+    @media (prefers-color-scheme: light) {
+      #dusk stop:nth-child(1) { stop-color: #64acf2 }
+      #dusk stop:nth-child(2) { stop-color: #dca2e2 }
+      #dusk stop:nth-child(3) { stop-color: #ffa8ac }
+      #dusk stop:nth-child(4) { stop-color: #ffce94 }
+      #dusk stop:nth-child(5) { stop-color: #7acddd }
+      #dusk stop:nth-child(6) { stop-color: #67b6e0 }
+      #dusk stop:nth-child(7) { stop-color: #5c88db }
+      #peach stop:nth-child(1) { stop-color: #fffbe1 }
+      #peach stop:nth-child(2) { stop-color: #fff6b9 }
+      #palm { fill: #494478 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#292748"/>
+      <stop offset=".37" stop-color="#795b8c"/>
+      <stop offset=".59" stop-color="#c47a95"/>
+      <stop offset=".68" stop-color="#dc9195"/>
+      <stop offset=".681" stop-color="#a97392"/>
+      <stop offset=".82" stop-color="#624e7e"/>
+      <stop offset="1" stop-color="#302a53"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#ffc38e" stop-opacity=".64"/>
+      <stop offset="1" stop-color="#ff998c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="peach" x2="0" y2="1">
+      <stop stop-color="#ffe4ba"/>
+      <stop offset="1" stop-color="#ffbb99" stop-opacity=".3"/>
+    </linearGradient>
+    <path id="frond" d="M0 0Q97-106 239-3q-45-21-83-19l9 6-43-8 9 6Q60-30 0 0"/>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#dusk)"/>
+  <g id="sunset">
+    <circle cx="370" cy="598" r="533" fill="url(#haze)"/>
+    <circle cx="370" cy="554" r="114" fill="url(#peach)"/>
+    <path fill="#ffe1c1" opacity=".23" d="M168 701q195-7 404 0-195 7-404 0m93 26q109-6 225 0-105 5-225 0m43 38q47-5 110 0-43 4-110 0"/>
+  </g>
+  <path fill="#433763" opacity=".55" d="M1600 642q-180 10-242 23t-325 15h567z"/>
+  <g id="palm" fill="#302848" opacity=".75">
+    <path d="M1700 1100Q1457 697 1358 375l-14 3q61 258 269 722z"/>
+    <g transform="translate(1351 376)">
+      <circle r="9"/>
+      <use href="#frond" transform="rotate(-32) scale(.87)"/>
+      <use href="#frond" transform="rotate(10)"/>
+      <use href="#frond" transform="rotate(49) scale(.87)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(-60) scale(.7)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(-19)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(15) scale(1.1)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(49)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(78) scale(.83)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @media (max-aspect-ratio: 6/5) {
+      #tower { transform: translateX(380px) }
+      #sun { transform: translateX(-350px) }
+      #dome { transform: translateX(-130px) }
+    }
+    @media (prefers-color-scheme: light) {
+      #dusk stop:nth-child(1) { stop-color: #729dec }
+      #dusk stop:nth-child(2) { stop-color: #f4a6b0 }
+      #dusk stop:nth-child(3) { stop-color: #ffb18c }
+      #dusk stop:nth-child(4) { stop-color: #ffdf9c }
+      #dusk stop:nth-child(5) { stop-color: #ffb38c }
+      #dusk stop:nth-child(6) { stop-color: #907bcf }
+      #skyline { fill: #d77978 }
+      #roofs { fill: #a15a7a }
+      #reflections { fill: #764e8b }
+      #tower, #arches path:first-child { fill: #614271 }
+      #tower path:nth-child(2), #bridge { stroke: #614271 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#372063"/>
+      <stop offset=".23" stop-color="#aa447e"/>
+      <stop offset=".43" stop-color="#ff796b"/>
+      <stop offset=".64" stop-color="#ffcb76"/>
+      <stop offset=".68" stop-color="#fa825e"/>
+      <stop offset="1" stop-color="#291845"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff5a8"/>
+      <stop offset=".32" stop-color="#ffb24c" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ff9579" stop-opacity="0"/>
+    </radialGradient>
+    <path id="blocks" d="M0 600V543h44v26h20v-61h28v-8h29v8h14v80h38v-29h29v18h17v-55h48v24h19v-89h38v103h44v-18h32v58Z"/>
+    <pattern id="arches" width="320" height="180" y="669" patternUnits="userSpaceOnUse">
+      <path fill="#211332" d="M0 0h320v164h-18C299 7 21 7 18 164H0Z"/>
+      <path fill="none" stroke="#844065" stroke-width="4" d="M9 150C26-10 294-10 311 150"/>
+      <path stroke="#ffb453" stroke-width="5" stroke-dasharray="14 26 6 34" d="M0 15h320"/>
+    </pattern>
+    <pattern id="car" width="160" height="36" patternUnits="userSpaceOnUse">
+      <rect width="156" height="35" rx="5" fill="#ffac32"/>
+      <path stroke="#3b2043" stroke-width="18" d="M0 16h156"/>
+      <path stroke="#ffebae" stroke-width="12" stroke-dasharray="13 4 8 8 25 6 8 6" d="M5 16h145"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#dusk)"/>
+  <g id="sun">
+    <circle cx="1280" cy="454" r="486" fill="url(#glow)"/>
+    <circle cx="1280" cy="454" r="120" fill="#fff5bf"/>
+    <path fill="#ffce76" d="M1110 708h343l-272 10 194 6-274 8 123 7-51 8 224-8-98-7 172-10zm42 63 264-9-120 12 68 8-258 11 163-15zm-46 47 298-11-192 14 150 7-180 4zm89 42 143-2-179 13z"/>
+  </g>
+  <path fill="#ffb58a" opacity=".55" d="M0 220l247 56 229 22-476-39zm0 112 273 11L0 356zm1600-117-247 53-316 18 563-21zm0 202-375 35 375-9zm-990-14 373 3-152-9z"/>
+  <path fill="#fff3ca" d="M70 128h4v4h-4zm610 80h4v4h-4zm520-122h4v4h-4zm-303 65 6 2-6 2-2 7-2-7-6-2 6-2 2-7zm540 11h5v5h-5z"/>
+  <g id="skyline" fill="#b14b62">
+    <rect y="600" width="1600" height="52"/>
+    <use xlink:href="#blocks"/>
+    <use xlink:href="#blocks" transform="translate(800 0) scale(-1 1)"/>
+    <use xlink:href="#blocks" x="800" y="53"/>
+    <use xlink:href="#blocks" transform="translate(1600 39) scale(-1 1)"/>
+  </g>
+  <g id="tower" fill="#422047">
+    <path d="M275 633l17-254h16l17 254zm14-316 5-64h12l5 64z"/>
+    <path stroke="#422047" stroke-width="6" d="M300 260V112"/>
+    <path stroke="#ff996c" stroke-width="6" stroke-dasharray="11 14" d="M300 216V115"/>
+    <circle cx="300" cy="112" r="5" fill="#ffb898"/>
+    <circle cx="300" cy="346" r="52"/>
+    <path stroke="#ff9764" stroke-width="7" stroke-dasharray="8 3" d="M248 343h104"/>
+    <path d="M271 278h58v6h-58zm6-13h46v6h-46z"/>
+  </g>
+  <g id="roofs" fill="#6a2857">
+    <use xlink:href="#blocks" x="-148" y="58"/>
+    <use xlink:href="#blocks" x="252" y="70"/>
+    <use xlink:href="#blocks" x="652" y="42"/>
+    <use xlink:href="#blocks" x="1052" y="67"/>
+    <use xlink:href="#blocks" x="1452" y="12"/>
+    <path id="dome" d="M853 636V518h14c0-91 128-91 128 0h14v118zM926 448l5-67 6 67z"/>
+    <rect y="616" width="1600" height="34"/>
+  </g>
+  <path stroke="#ffc179" stroke-width="6" stroke-dasharray="8 10 5 18 8 41" d="M0 631h1600M59 605h110M687 588h92m710-14h111"/>
+  <rect y="669" width="1600" height="164" fill="url(#arches)"/>
+  <rect x="480" y="612" width="796" height="36" fill="url(#car)"/>
+  <path id="bridge" stroke="#211332" stroke-width="24" d="M0 660h1600"/>
+  <path id="reflections" fill="#28163e" opacity=".72" d="M0 827l173 9L0 846zm114 47 363-17-140-12-104 9 59 4zm347 16 168-12-72-9 225 5zm78-60 105-7 108 7-116 8zm200 16 224-17 63 8-75 9zm146 59 244-25-187 6 55 5zm237-60 161-16 112 9zm478-21-163 19 163 6zm0 73-294 23 294-5z"/>
+  <path fill="#ff9180" opacity=".65" d="M0 869l238 6L0 878zm1600 8-284 13 284-4zm-503 54 277-11-110-4zm-816-30 339-8-184 11z"/>
+</svg>

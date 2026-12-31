@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @media (max-aspect-ratio: 7/5) {
+      #philharmonie { transform: translateX(190px) }
+      #pier { transform: translateX(-190px) }
+    }
+    @media (max-aspect-ratio: 1/1) {
+      #philharmonie { transform: translate(360px, 185px) scale(.73) }
+      #pier { transform: translate(-30px, 170px) scale(.75) }
+      #moon { transform: translateX(-225px) }
+      #ferry { transform: translate(174px, 210px) scale(.75) }
+    }
+    @media (max-aspect-ratio: 2/3) {
+      #philharmonie { transform: translate(554px, 343px) scale(.49) }
+      #pier { transform: translate(121px, 272px) scale(.6) }
+    }
+    @media (prefers-color-scheme: light) {
+      #sky stop:nth-child(1) { stop-color: #4c9eed }
+      #sky stop:nth-child(2) { stop-color: #79c9f3 }
+      #sky stop:nth-child(3) { stop-color: #aae7ed }
+      #sky stop:nth-child(4) { stop-color: #ffdfb1 }
+      #sky stop:nth-child(5) { stop-color: #fff1bd }
+      #elbe stop:nth-child(1) { stop-color: #ffdda8 }
+      #elbe stop:nth-child(2) { stop-color: #89d9e3 }
+      #elbe stop:nth-child(3) { stop-color: #54b6d6 }
+      #elbe stop:nth-child(4) { stop-color: #3584c8 }
+      #philharmonie, #pier, #ferry { opacity: .83 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#081735"/>
+      <stop offset=".38" stop-color="#17578b"/>
+      <stop offset=".68" stop-color="#57b5c7"/>
+      <stop offset=".88" stop-color="#ffb28e"/>
+      <stop offset="1" stop-color="#ffda98"/>
+    </linearGradient>
+    <linearGradient id="elbe" x2="0" y2="1">
+      <stop stop-color="#ffb581"/>
+      <stop offset=".11" stop-color="#7cacc0"/>
+      <stop offset=".33" stop-color="#206f97"/>
+      <stop offset="1" stop-color="#071831"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#a1faf4" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#5abaff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="1" x2=".24" y2="0">
+      <stop stop-color="#19447a"/>
+      <stop offset=".38" stop-color="#2896b7"/>
+      <stop offset=".78" stop-color="#86e4e6"/>
+      <stop offset="1" stop-color="#e0fff8"/>
+    </linearGradient>
+    <pattern id="panes" width="18" height="19" patternUnits="userSpaceOnUse">
+      <path d="M0 19V0H18" stroke="#092e59" stroke-width="2" opacity=".6" fill="none"/>
+      <path d="M2 3q4 13 14 0v9q-7 9-14 0z" fill="#ecffff" opacity=".22"/>
+    </pattern>
+    <pattern id="brick" width="44" height="78" patternUnits="userSpaceOnUse" y="565">
+      <rect width="44" height="78" fill="#a54c46"/>
+      <path fill="#592e44" d="M0 0h8v78H0z"/>
+      <path stroke="#311f38" stroke-width="24" stroke-dasharray="5 6" d="M26 7v71"/>
+      <path stroke="#a54c46" stroke-width="4" d="M21 0v78M31 0v78"/>
+      <path stroke="#ffb569" stroke-width="6" d="M16 7v5m10 17v5m10 17v5"/>
+    </pattern>
+    <g id="crane" fill="#304663">
+      <path d="M0 0l17-86h37L72 0H60L46-57H23L11 0zm-15-100h75v15h-75zM30-98v-57h7v57z"/>
+      <path fill="none" stroke="#304663" stroke-width="4" d="M-20-98l53-56 106 56H37m-21 29 43 48m-48 0 43-48"/>
+      <path stroke="#304663" stroke-width="8" d="M-17-97h166"/>
+      <path stroke="#304663" stroke-width="2" d="M116-96v51m9-51v51"/>
+      <path d="M110-48h21v6h-21z"/>
+    </g>
+    <path id="gull" d="M0 0Q15-9 27 3Q36-15 58-12Q39-9 29 10Q18-2 0 0" fill="#fff4e0"/>
+    <path id="glint" fill="#ffcf83" d="M-45 0h90L-6 5l27 4-45 2 15-5zm15 18 55-2-26 5 38 4-57 2 13-5zm-1 19 65-3-21 6zm15 10 46-2-15 5-11-1zm-8 12 32-2-8 5-14-1zm11 18 34-3-17 5z"/>
+  </defs>
+
+  <rect width="1600" height="662" fill="url(#sky)"/>
+  <rect y="661" width="1600" height="339" fill="url(#elbe)"/>
+  <g id="moon">
+    <circle cx="1070" cy="298" r="290" fill="url(#halo)"/>
+    <path fill="#fff7d4" d="M1070 228a70 70 0 1 0 68 86 65 65 0 0 1-68-86"/>
+  </g>
+  <path fill="#ecfffc" d="M180 153h4v4h-4zm340 121h4v4h-4zm336-180h4v4h-4zm347 72 2 8 8 2-8 2-2 9-2-9-8-2 8-2zm-505 24 2 8 8 2-8 2-2 8-2-8-8-2 8-2zm751-65h5v5h-5z"/>
+  <path fill="#addbe6" opacity=".26" d="M0 181q123 8 206 57l380 53L0 226zm1600 20-359 55 130-4-191 42 420-54zM0 346l810 63-293-11-182 6L0 377z"/>
+  <path fill="#ffddc3" opacity=".61" d="M1600 396q-173 6-274 55l-429 50 703-55zM0 431l562 70-176-4 440 48L0 480zm1600 65-558 49 558-20z"/>
+  <use href="#gull" transform="translate(452 332) rotate(13)"/>
+  <use href="#gull" transform="translate(531 347) scale(.63)"/>
+  <use href="#gull" transform="translate(1191 391) scale(.72) rotate(-8)"/>
+
+  <!-- Shipyards on the far bank -->
+  <path fill="#776482" d="M0 670V581h438v38h73v-12h63v-25l54-20 54 20v22h83v-32h32v24h15v-74l8-66 8 66v84h61v-27h68v26h68v-51h35v35h160v-61h61v56h319v86z"/>
+  <use href="#crane" transform="translate(488 642) scale(1.13)"/>
+  <use href="#crane" transform="translate(662 643) scale(.79)"/>
+  <use href="#crane" transform="translate(1140 647) scale(-1.22 1.22)"/>
+  <use href="#crane" transform="translate(983 644) scale(-.84 .84)"/>
+  <path fill="#172f50" d="M0 662v-31h453l49-22 49 22 49-22 49 22h129v-12h72v14h119v-26h36v14h161v-9h434v50z"/>
+  <path stroke="#ffd28c" stroke-width="5" stroke-dasharray="7 9 5 12 20 8 5 24" d="M0 648h1600"/>
+  <use href="#glint" x="865" y="668"/>
+  <use href="#glint" x="644" y="668"/>
+
+  <g id="philharmonie">
+    <path fill="#10284a" opacity=".8" d="M0 671h490l-92 24 48 10-78 7 110 9-84 6 40 14-181 6 125 15-378 48z"/>
+    <path fill="#55cee0" opacity=".48" d="M80 683h248l-50 26 39 5-91 8 62 8-88 9 147 6-188 16 79 9-172 9 95-18-40-7 32-14-87-13z"/>
+    <use href="#glint" x="125" y="684"/>
+    <use href="#glint" x="381" y="687"/>
+    <path fill="url(#brick)" d="M32 554h418v105H32z"/>
+    <path fill="#301f3a" opacity=".7" d="M32 554h100v105H32z"/>
+    <path stroke="#142643" stroke-width="17" d="M24 553h435"/>
+    <path stroke="#ffcf88" stroke-width="8" stroke-dasharray="9 3" d="M29 553h425"/>
+    <g fill="url(#glass)">
+      <path id="roof" d="M24 544V339Q78 373 132 275Q205 411 268 342Q321 431 366 385Q411 430 459 401V544Z"/>
+    </g>
+    <path fill="#17437a" opacity=".65" d="M24 544V339Q78 373 132 275V544z"/>
+    <path fill="#abfff5" opacity=".25" d="M132 275l104 269H132zm136 67 83 202H213zm98 43 90 159H318z"/>
+    <use href="#roof" fill="url(#panes)"/>
+    <path stroke="#fafff2" stroke-width="4" fill="none" d="M24 339Q78 373 132 275Q205 411 268 342Q321 431 366 385Q411 430 459 401"/>
+    <path fill="#102440" d="M0 646h467l34 26H0z"/>
+    <path stroke="#f89565" stroke-width="5" stroke-dasharray="24 40 8 11" d="M0 654h463"/>
+  </g>
+
+  <!-- Landungsbrücken clock tower and landing stage -->
+  <g id="pier">
+    <path fill="#102440" opacity=".82" d="M1600 670h-507l148 24-77 6 205 6-140 15 189 14-102 5 61 24-84 16 128 8-97 11 124 48 152-33z"/>
+    <use href="#glint" x="1276" y="687"/>
+    <use href="#glint" x="1430" y="689"/>
+    <use href="#glint" x="1539" y="682"/>
+    <path fill="#223759" d="M1350 658V517h126v141z"/>
+    <path fill="#184b61" d="M1368 520V350h88v170z"/>
+    <path fill="#216c7c" d="M1368 520V350h24v170z"/>
+    <path stroke="#10314a" stroke-width="9" d="M1376 361v153m22-153v153m28-153v153m22-153v153"/>
+    <path fill="#153552" d="M1368 360h88v68h-88z"/>
+    <circle cx="1412" cy="394" r="32" fill="#ffeaad" stroke="#122b46" stroke-width="12"/>
+    <path stroke="#122b46" stroke-width="5" fill="none" d="M1412 372v22l15 7"/>
+    <path fill="#102b46" d="M1359 348h106v15h-106zm8-71h90v11h-90zm40-65 5-66 5 66z"/>
+    <path fill="#247988" d="M1372 277q0-43 30-55v-17h20v17q30 12 30 55z"/>
+    <path fill="#6ac2bd" d="M1372 277q0-43 30-55v-17h10v17q-17 13-17 55z"/>
+    <path stroke="#153552" stroke-width="10" d="M1379 287v63m22-63v63m22-63v63m22-63v63"/>
+    <circle cx="1412" cy="164" r="5" fill="#ffc16b"/>
+    <path fill="#1d3453" d="M1164 648v-62h436v62z"/>
+    <path fill="#216574" d="M1138 587l57-66h395l35 66z"/>
+    <path fill="#11304c" d="M1353 517h118l9 80-68-42-68 42z"/>
+    <path fill="#ffbd72" d="M1365 603l47-33 47 33v48h-94z"/>
+    <path fill="#122843" d="M1383 654v-31a29 29 0 0 1 58 0v31z"/>
+    <path stroke="#ffca7b" stroke-width="33" stroke-dasharray="12 9" d="M1184 620h164m134 0h118"/>
+    <path fill="#091e39" d="M1092 668l70-24h438v38h-508z"/>
+    <path stroke="#ff9271" stroke-width="5" d="M1162 647h438M1138 587h195m157 0h110"/>
+  </g>
+
+  <path fill="#74d2db" opacity=".55" d="M0 696l243 6-243 7zm393 36 201-9-67 9 204 2-161 6zm1207-25-224 9 224 5zM91 821l317-20-131 17 74 6zm1509 17-201-10-157 11 160-3zm-537-87 247 17-161-3zM303 911l204-20 142 6zm497-43 307-9-213 15zm800 62-433-42 179 28z"/>
+  <path fill="#ffbd87" d="M519 704l192-7-123 10zm314-3 249-10-197 14zm507 78 149-4-75 10zM78 795l124-9-71 12zm260-37 125-4-61 8zm1004 58 93-15 58 9z"/>
+  <g id="ferry">
+    <path fill="#0c2847" opacity=".8" d="M698 812h336l-94 15 68 3-271 13 113-12z"/>
+    <path fill="#fff3cd" d="M691 783l20-49h168l26 22h48l13 27z"/>
+    <path fill="#103252" d="M714 741h151l16 16H708zm41-6v-32h5v32zm29 0v-17h43v17z"/>
+    <path stroke="#103252" stroke-width="13" stroke-dasharray="15 4" d="M708 771h243"/>
+    <path fill="#f45345" d="M649 773l89 9h247l-25 34H695z"/>
+    <path fill="#101e39" d="M679 801h294l-14 16H696z"/>
+    <path fill="#a2e8e8" d="M595 812l66-9 104 14zm335 7 128-17 194 13-165-2z"/>
+  </g>
+</svg>

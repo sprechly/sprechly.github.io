@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 960" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @media (prefers-color-scheme: light) {
+      #sky stop:nth-child(1) { stop-color: #57a6ee }
+      #sky stop:nth-child(2) { stop-color: #a7e0fa }
+      #sky stop:nth-child(3) { stop-color: #fff2ce }
+      #dawn stop:nth-child(1) { stop-color: #ffe4a8 }
+      #dawn stop:nth-child(2) { stop-color: #ffeed5 }
+      #rock stop:nth-child(1) { stop-color: #6194ce }
+      #rock stop:nth-child(2) { stop-color: #85b4e1 }
+      #rock stop:nth-child(3) { stop-color: #e0eaff }
+      #haze stop:nth-child(1) { stop-color: #5784bc }
+      #haze stop:nth-child(2) { stop-color: #b4daf5 }
+      #slope stop:nth-child(1) { stop-color: #396ba0 }
+      #slope stop:nth-child(2) { stop-color: #79b9cd }
+      #peaks { fill: #b0d1ea }
+      #snow { fill: #fffdf2 }
+      #shade { fill: #4b77a9 }
+      #ridge { fill: #77a5cc }
+      #valley { fill: #427ca1 }
+      #pines { fill: #305f84 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#6479ac"/>
+      <stop offset=".34" stop-color="#eba8a4"/>
+      <stop offset=".57" stop-color="#ffdb9d"/>
+    </linearGradient>
+    <radialGradient id="dawn" cx=".1" cy=".36" r=".55">
+      <stop stop-color="#fff5bb"/>
+      <stop offset=".32" stop-color="#ffbc85" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffb38b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rock" x2=".18" y2="1">
+      <stop stop-color="#534571"/>
+      <stop offset=".48" stop-color="#766490"/>
+      <stop offset="1" stop-color="#efac9f"/>
+    </linearGradient>
+    <linearGradient id="haze" x2="0" y2="1">
+      <stop stop-color="#34436d"/>
+      <stop offset="1" stop-color="#9696bb"/>
+    </linearGradient>
+    <linearGradient id="slope" x2=".1" y2="1">
+      <stop stop-color="#122846"/>
+      <stop offset="1" stop-color="#426083"/>
+    </linearGradient>
+    <path id="fir" d="M0 0l-6 22 3-2-8 17 6-3-10 20 8-4-12 22 10-5-15 24 20-5v14h8V86l20 5-15-24 10 5-12-22 8 4-10-20 6 3-8-17 3 2Z"/>
+    <g id="grove">
+      <use xlink:href="#fir" transform="translate(0 26) scale(.8)"/>
+      <use xlink:href="#fir" transform="translate(23 14) scale(.94)"/>
+      <use xlink:href="#fir" transform="translate(45 46) scale(.6)"/>
+      <use xlink:href="#fir" transform="translate(62 23) scale(.87)"/>
+      <use xlink:href="#fir" transform="translate(90 1) scale(1.13)"/>
+      <use xlink:href="#fir" transform="translate(119 40) scale(.7)"/>
+    </g>
+    <path id="bird" d="M0 0q8 0 12 6 3-8 15-10-10 5-14 14Q8 4 0 0"/>
+  </defs>
+  <rect width="1600" height="960" fill="url(#sky)"/>
+  <rect width="1600" height="960" fill="url(#dawn)"/>
+  <circle cx="163" cy="319" r="63" fill="#fff5d0"/>
+  <path fill="#fff3cd" opacity=".38" d="M0 273l103 8 48 10L0 286zm0 76 231-8 93 9-324 7zm1600-180-295 32-153-2 448-38z"/>
+  <g fill="#4a4264">
+    <use xlink:href="#bird" transform="translate(53 217) rotate(-8)"/>
+    <use xlink:href="#bird" transform="translate(105 182) scale(.67)"/>
+    <use xlink:href="#bird" transform="translate(115 225) rotate(9) scale(.48)"/>
+  </g>
+  <path id="peaks" fill="#cd8891" d="M0 416l69-33 82 44 31-6 111-84 54 46 32-9 150 102 73-43 92 25 218-112 190 135 498-94V960H0Z"/>
+  <path fill="url(#rock)" d="M0 394l32 32 21 3 41 37 37-6 67 31 125-61 26 6 50-42 45 14 92-125 21 3 27-48 83 92 64 8 65 64 31 2 65 47 206-177 37 32 90-18 83 66 64-46 18 2 83-98 31 20 22-6 71 116 35-26 48 27V690H0Z"/>
+  <path id="snow" fill="#ffcbb2" d="M500 332l36-49 21 3 27-48-7 54-16 7-47 60 17-44zm796 23 76-47 18 2 83-98-19 60-14-2-22 59-4-15-45 32 9-19zm177-143 31 20 22-6 54 91-50-46-5 15-19-39-16 1z"/>
+  <path id="shade" fill="#423c66" opacity=".52" d="M1473 212l17 36 16-1 13 31-17-10 31 83-30-31-12 5-22-58-15 5zm53 14 71 116 35-26 48 27v134l-138-119 53 24-33-46 14 5z"/>
+  <path id="ridge" fill="#565883" d="M0 499l87 11 60 25 70-12 53 25 133-80 32 1 43-34 119 35 60-14 65 46 55 5 205-86 106 26 47-9 119 55 140-92 59-9 76-47 71 52v310H0Z"/>
+  <path fill="url(#haze)" d="M0 441q62 64 122 95l53 9 65 42 129-8 230 75 331-133 104 5 187-106 111 42 38-2 66 48 164-79v336H0Z"/>
+  <path fill="url(#slope)" d="M0 555C175 579 222 662 464 677S804 793 1000 705 1340 616 1600 490V960H0Z"/>
+  <path id="valley" fill="#172d4c" d="M0 663q166 13 342 97t502 86q178-69 390-126t366-119v359H0Z"/>
+  <g id="pines" fill="#0c203b">
+    <path d="M0 690q218 109 349 134t400 136H0zM1600 635L1560 670 1460 696 1392 704 1349 736 1290 751 1220 785 1188 798 1111 822 863 960H1600Z"/>
+    <use xlink:href="#grove" transform="translate(4 607) rotate(6) scale(1.28)"/>
+    <use xlink:href="#grove" transform="translate(148 715) scale(.72)"/>
+    <use xlink:href="#grove" transform="translate(225 747) scale(.64)"/>
+    <use xlink:href="#grove" transform="translate(299 775) scale(.52)"/>
+    <use xlink:href="#grove" transform="translate(1565 560) scale(-1.5 1.5)"/>
+    <use xlink:href="#grove" transform="translate(1400 669) scale(-1 1)"/>
+    <use xlink:href="#grove" transform="translate(1283 723) scale(-.8 .8)"/>
+    <use xlink:href="#grove" transform="translate(1191 776) scale(-.55 .55)"/>
+  </g>
+</svg>
